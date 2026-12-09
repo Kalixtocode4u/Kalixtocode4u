@@ -68,13 +68,6 @@ eficientes, escaláveis e bem estruturadas.
 
 ---
 
-## 📈 Estatísticas do GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Kalixtocode4u&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Kalixtocode4u&layout=compact&theme=radical)
-
----
-
 ## 🎯 Objetivos
 
 - 📌 Evoluir como desenvolvedor **Full Stack**
